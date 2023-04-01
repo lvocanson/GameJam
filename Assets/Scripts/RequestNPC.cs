@@ -18,5 +18,6 @@ public class RequestNPC : MonoBehaviour
     void Update()
     {
         GetComponent<TextMeshPro>().text = quest.Body;
+        
     }
 }
