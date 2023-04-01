@@ -8,11 +8,7 @@ using UnityEngine.UIElements;
 public class RequestNPC : MonoBehaviour
 {
     //[SerializeField] Request quest;
-
-
     [SerializeField] GameObject quest;
-
-
     // Update is called once per frame
     void Update()
     {
