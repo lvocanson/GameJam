@@ -7,7 +7,7 @@ using UnityEngine.UIElements;
 
 public class RequestNPC : MonoBehaviour
 {
-    Request quest = new Request();
+     public Request quest = new Request();
     // Start is called before the first frame update
     void Start()
     {
@@ -18,6 +18,7 @@ public class RequestNPC : MonoBehaviour
     void Update()
     {
         GetComponent<TextMeshPro>().text = quest.Body;
+        
     }
 
 
